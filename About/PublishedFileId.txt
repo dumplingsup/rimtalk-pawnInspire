@@ -1,0 +1,2 @@
+<!-- Replace this with your actual Steam Workshop PublishedFileId after publishing -->
+<!-- This file is optional and only needed for Steam Workshop distribution -->

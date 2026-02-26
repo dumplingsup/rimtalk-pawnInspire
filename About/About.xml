@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Pawn Inspire</name>
+    <author>RimTalk Community</author>
+    <packageId>cj.pawninspire</packageId>
+    <modVersion>1.0.0</modVersion>
+    <url>https://github.com/rimtalk/PawnInspire</url>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>cj.rimtalk</packageId>
+            <displayName>RimTalk</displayName>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>cj.rimtalk</li>
+    </loadAfter>
+    <description>A RimTalk submod that allows players to inspire pawns through dialogue. Speak to your pawns with encouraging words to grant them buffs, or warn them of danger to increase their combat effectiveness.
+
+Features:
+- Keyword detection for player dialogue
+- Mood boosts from praise
+- Combat buffs from tactical warnings
+- Customizable effect definitions
+- Sentiment analysis fallback
+
+Usage:
+- Right-click a pawn → Talk → Enter inspiring words
+- "Good job!" / "Well done!" → Mood boost
+- "Dodge!" / "Watch out!" → Combat buffs
+</description>
+</ModMetaData>

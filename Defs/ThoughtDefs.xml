@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- ======================================================================= -->
+    <!-- Pawn Inspire Thought Definitions -->
+    <!-- Mood effects applied when player speaks to pawns -->
+    <!-- ======================================================================= -->
+
+    <!-- Praised - Received compliments -->
+    <ThoughtDef>
+        <defName>Inspire_Praised</defName>
+        <label>praised</label>
+        <thoughtClass>Thought_MemorySocial</thoughtClass>
+        <showBubble>true</showBubble>
+        <durationDays>2</durationDays>
+        <stackLimit>5</stackLimit>
+        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+        <nullifyingTraits>
+            <li>Psychopath</li>
+        </nullifyingTraits>
+        <nullifyingHediffs>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">Inhumanized</li>
+        </nullifyingHediffs>
+        <stages>
+            <li>
+                <label>被赞美</label>
+                <description>有人夸我做得好！感觉真不错。</description>
+                <baseMoodEffect>8</baseMoodEffect>
+                <baseOpinionOffset>2</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- Tactical Alert - Warned about danger -->
+    <ThoughtDef>
+        <defName>Inspire_TacticalAlert</defName>
+        <label>tactical alert</label>
+        <thoughtClass>Thought_MemorySocial</thoughtClass>
+        <showBubble>true</showBubble>
+        <durationDays>1</durationDays>
+        <stackLimit>3</stackLimit>
+        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+        <nullifyingTraits>
+            <li>Psychopath</li>
+        </nullifyingTraits>
+        <nullifyingHediffs>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">Inhumanized</li>
+        </nullifyingHediffs>
+        <stages>
+            <li>
+                <label>战术警戒</label>
+                <description>同伴提醒我注意危险，让我更加警惕。</description>
+                <baseMoodEffect>2</baseMoodEffect>
+                <baseOpinionOffset>1</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- Motivated - General encouragement -->
+    <ThoughtDef>
+        <defName>Inspire_Motivated</defName>
+        <label>motivated</label>
+        <thoughtClass>Thought_MemorySocial</thoughtClass>
+        <showBubble>true</showBubble>
+        <durationDays>1</durationDays>
+        <stackLimit>4</stackLimit>
+        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+        <nullifyingTraits>
+            <li>Psychopath</li>
+        </nullifyingTraits>
+        <nullifyingHediffs>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">Inhumanized</li>
+        </nullifyingHediffs>
+        <stages>
+            <li>
+                <label>备受鼓舞</label>
+                <description>同伴的鼓励让我充满动力！</description>
+                <baseMoodEffect>5</baseMoodEffect>
+                <baseOpinionOffset>1</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <!-- Demoralized - Negative sentiment (fallback) -->
+    <ThoughtDef>
+        <defName>Inspire_Demoralized</defName>
+        <label>demoralized</label>
+        <thoughtClass>Thought_MemorySocial</thoughtClass>
+        <showBubble>true</showBubble>
+        <durationDays>2</durationDays>
+        <stackLimit>3</stackLimit>
+        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+        <nullifyingTraits>
+            <li>Psychopath</li>
+        </nullifyingTraits>
+        <nullifyingHediffs>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">Inhumanized</li>
+        </nullifyingHediffs>
+        <stages>
+            <li>
+                <label>沮丧</label>
+                <description>听到那些话让我很沮丧...</description>
+                <baseMoodEffect>-8</baseMoodEffect>
+                <baseOpinionOffset>-3</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

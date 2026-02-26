@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- ======================================================================= -->
+    <!-- Pawn Inspire Hediff Definitions -->
+    <!-- Temporary buffs for inspiration effects -->
+    <!-- ======================================================================= -->
+
+    <!-- Temporary Inspiration Buff -->
+    <!-- This is a generic temp buff that can be used for various stat boosts -->
+    <HediffDef>
+        <defName>Inspire_TempBuff</defName>
+        <label>inspired</label>
+        <labelNoun>inspiration</labelNoun>
+        <description>Temporary inspiration buff from encouraging words.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(255, 215, 0)</defaultLabelColor>
+        <isBad>false</isBad>
+        <makesSickThought>false</makesSickThought>
+        <tendable>false</tendable>
+        <scenarioCanAdd>false</scenarioCanAdd>
+        <maxSeverity>1</maxSeverity>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <showRemainingTime>True</showRemainingTime>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <label>inspired</label>
+                <statOffsets>
+                    <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+                </statOffsets>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <!-- Combat Focus - Enhanced combat abilities -->
+    <HediffDef>
+        <defName>Inspire_CombatFocus</defName>
+        <label>combat focus</label>
+        <labelNoun>combat focus</labelNoun>
+        <description>Enhanced combat focus from motivational words.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(255, 100, 100)</defaultLabelColor>
+        <isBad>false</isBad>
+        <makesSickThought>false</makesSickThought>
+        <tendable>false</tendable>
+        <scenarioCanAdd>false</scenarioCanAdd>
+        <maxSeverity>1</maxSeverity>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <showRemainingTime>True</showRemainingTime>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <label>combat focus</label>
+                <statOffsets>
+                    <MeleeHitChance>0.10</MeleeHitChance>
+                    <MeleeDodgeChance>0.15</MeleeDodgeChance>
+                    <ShootingAccuracyPawn>0.05</ShootingAccuracyPawn>
+                </statOffsets>
+            </li>
+        </stages>
+    </HediffDef>
+
+</Defs>

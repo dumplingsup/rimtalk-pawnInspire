@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZKqlGtRHMbc=",
+  "success": true,
+  "projectFilePath": "/home/chy/Projects/rimtalk_base/PawnInspire/PawnInspire.csproj",
+  "expectedPackageFiles": [
+    "/home/chy/.nuget/packages/indexrange/1.0.3/indexrange.1.0.3.nupkg.sha512",
+    "/home/chy/.nuget/packages/krafs.rimworld.ref/1.6.4739-beta/krafs.rimworld.ref.1.6.4739-beta.nupkg.sha512",
+    "/home/chy/.nuget/packages/lib.harmony/2.3.3/lib.harmony.2.3.3.nupkg.sha512",
+    "/home/chy/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/home/chy/.nuget/packages/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

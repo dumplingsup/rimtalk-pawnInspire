@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- ======================================================================= -->
+    <!-- Pawn Inspire Effect Definitions -->
+    <!-- These defs map keywords to inspiration effects -->
+    <!-- ======================================================================= -->
+
+    <!-- Tactical Warning - Dodge Buff -->
+    <PawnInspire.InspireEffectDef MayRequire="cj.rimtalk">
+        <defName>Inspire_DodgeUp</defName>
+        <label>tactical warning</label>
+        <description>Warn someone to dodge, increasing their combat evasion.</description>
+        <keywords>
+            <li>快躲开</li>
+            <li>躲开</li>
+            <li>闪避</li>
+            <li>躲避</li>
+            <li>dodge</li>
+            <li>move</li>
+            <li>watch out</li>
+            <li>careful</li>
+            <li>duck</li>
+        </keywords>
+        <effectType>Thought</effectType>
+        <thoughtDef>Inspire_TacticalAlert</thoughtDef>
+    </PawnInspire.InspireEffectDef>
+
+    <!-- Praise - Mood Boost -->
+    <PawnInspire.InspireEffectDef MayRequire="cj.rimtalk">
+        <defName>Inspire_MoodBoost</defName>
+        <label>praise</label>
+        <description>Praise someone for their work, boosting their mood.</description>
+        <keywords>
+            <li>做得好</li>
+            <li>太棒了</li>
+            <li>厉害</li>
+            <li>干得好</li>
+            <li>不错</li>
+            <li>good job</li>
+            <li>well done</li>
+            <li>nice</li>
+            <li>great</li>
+            <li>awesome</li>
+            <li>excellent</li>
+            <li>perfect</li>
+            <li>brilliant</li>
+            <li>outstanding</li>
+        </keywords>
+        <effectType>Thought</effectType>
+        <thoughtDef>Inspire_Praised</thoughtDef>
+    </PawnInspire.InspireEffectDef>
+
+    <!-- Combat Motivation - Combat Rush -->
+    <PawnInspire.InspireEffectDef MayRequire="cj.rimtalk">
+        <defName>Inspire_CombatRush</defName>
+        <label>combat motivation</label>
+        <description>Motivate someone to fight, increasing their combat effectiveness.</description>
+        <keywords>
+            <li>加油</li>
+            <li>战斗</li>
+            <li>打败他们</li>
+            <li>击败他们</li>
+            <li>反击</li>
+            <li>fight</li>
+            <li>attack</li>
+            <li>beat them</li>
+            <li>get them</li>
+            <li>show them</li>
+        </keywords>
+        <effectType>Thought</effectType>
+        <thoughtDef>Inspire_Motivated</thoughtDef>
+    </PawnInspire.InspireEffectDef>
+
+    <!-- Work Encouragement - Productivity Boost -->
+    <PawnInspire.InspireEffectDef MayRequire="cj.rimtalk">
+        <defName>Inspire_WorkHard</defName>
+        <label>work encouragement</label>
+        <description>Encourage someone to work harder, improving their work speed.</description>
+        <keywords>
+            <li>继续努力</li>
+            <li>加油干</li>
+            <li>坚持</li>
+            <li>工作</li>
+            <li>keep going</li>
+            <li>work hard</li>
+            <li>don't give up</li>
+            <li>keep it up</li>
+            <li>persevere</li>
+        </keywords>
+        <effectType>Thought</effectType>
+        <thoughtDef>Inspire_Motivated</thoughtDef>
+    </PawnInspire.InspireEffectDef>
+
+</Defs>

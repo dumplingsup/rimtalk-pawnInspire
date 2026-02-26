@@ -1,0 +1,12 @@
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.csproj.AssemblyReference.cache
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.GeneratedMSBuildEditorConfig.editorconfig
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.AssemblyInfoInputs.cache
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.AssemblyInfo.cs
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.csproj.CoreCompileInputs.cache
+/home/chy/Projects/rimtalk_base/PawnInspire/1.6/Assemblies/PawnInspire.dll
+/home/chy/Projects/rimtalk_base/PawnInspire/1.6/Assemblies/PawnInspire.pdb
+/home/chy/Projects/rimtalk_base/PawnInspire/1.6/Assemblies/IndexRange.dll
+/home/chy/Projects/rimtalk_base/PawnInspire/1.6/Assemblies/0Harmony.dll
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInsp.C1E318BA.Up2Date
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.dll
+/home/chy/Projects/rimtalk_base/PawnInspire/obj/Release/PawnInspire.pdb

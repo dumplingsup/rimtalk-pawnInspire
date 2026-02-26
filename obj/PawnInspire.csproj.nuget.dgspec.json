@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/chy/Projects/rimtalk_base/PawnInspire/PawnInspire.csproj": {}
+  },
+  "projects": {
+    "/home/chy/Projects/rimtalk_base/PawnInspire/PawnInspire.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/chy/Projects/rimtalk_base/PawnInspire/PawnInspire.csproj",
+        "projectName": "PawnInspire",
+        "projectPath": "/home/chy/Projects/rimtalk_base/PawnInspire/PawnInspire.csproj",
+        "packagesPath": "/home/chy/.nuget/packages/",
+        "outputPath": "/home/chy/Projects/rimtalk_base/PawnInspire/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/chy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {
+              "/home/chy/Projects/rimtalk_base/RimTalk/RimTalk.csproj": {
+                "projectPath": "/home/chy/Projects/rimtalk_base/RimTalk/RimTalk.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Krafs.Rimworld.Ref": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.6.*-*, )"
+            },
+            "Lib.Harmony": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.3.3, )"
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/chy/.dotnet/sdk/8.0.417/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/chy/Projects/rimtalk_base/RimTalk/RimTalk.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/chy/Projects/rimtalk_base/RimTalk/RimTalk.csproj",
+        "projectName": "RimTalk",
+        "projectPath": "/home/chy/Projects/rimtalk_base/RimTalk/RimTalk.csproj",
+        "packagesPath": "/home/chy/.nuget/packages/",
+        "outputPath": "/home/chy/Projects/rimtalk_base/RimTalk/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/chy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "IndexRange": {
+              "target": "Package",
+              "version": "[1.0.3, )"
+            },
+            "Krafs.Rimworld.Ref": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.6.*-*, )"
+            },
+            "Lib.Harmony.Ref": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.*, )"
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/chy/.dotnet/sdk/8.0.417/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
